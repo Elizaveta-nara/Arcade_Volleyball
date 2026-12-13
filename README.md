@@ -20,10 +20,7 @@
 
 Оригинальная игра: [Arcade Volleyball на Old-Games.ru](https://www.old-games.ru/game/3788.html)
 
-Дополнительные материалы:
-- [Скриншоты оригинальной игры](https://www.old-games.ru/game/screenshots/3788.html)
-- [Видео](https://www.old-games.ru/game/video/3788.html)
-- [Играть в браузере](https://www.old-games.ru/game/play/3788.html)
+
 
 ## Об игре
 
